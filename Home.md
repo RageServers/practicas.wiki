@@ -1,1 +1,1 @@
-Bienvenidos ,este es unas practicas que hare de proyectos apra aprender de programacion.
+Bienvenidos ,este es unas practicas que hare de proyectos para aprender de programacion.
